@@ -8,7 +8,7 @@ When the user is prompted to `press enter to exit to main and erase all local va
 
 **`key.aes` file encryption**
 
-As of version 1.2, the key is encrypted in the `key.aes` file using a public key. This means that the key is not stored in plaintext in the `key.aes` file but instead requires the public key found in the program to unlock it. Currently, the public key is ||5qSW6IMKejDeXqFRxHtWZqV6eaqPura7klInzwxjgtk=||.
+As of version 1.2, the key is encrypted in the `key.aes` file using a public key. This means that the key is not stored in plaintext in the `key.aes` file but instead requires the public key found in the program to unlock it. Currently, the public key is `5qSW6IMKejDeXqFRxHtWZqV6eaqPura7klInzwxjgtk=`.
 
 **List of local variables erased in the secure-erase process:**
 ```
