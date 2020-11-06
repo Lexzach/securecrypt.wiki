@@ -1,2 +1,7 @@
+# v1.2
+- Key is now encrypted in key.aes file
+- Key will be decrypted using a public key found in the program
+- View key message changed to show that it will be hard to extract key if it isn't viewed
+
 # v1.1
 - Release version
