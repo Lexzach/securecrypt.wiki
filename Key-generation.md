@@ -1,10 +1,10 @@
 **How to generate a key**
 
-To generate a key, open up the software and type `g` on your keyboard, and press enter. The software will now automatically generate a 32-bit AES key. You will be prompted to enter two options.
+SecureCrypt uses a secure and offline method to generate keys. To generate a key, open up the software and type `g` on your keyboard, and press enter. The software will now automatically generate a 32-byte AES key. Below are the options that will be requested upon generating a key.
 
 **Display key**
 
-The software will ask if you would like to display the key it has generated. As of version 1.2 this is very important because the key is now encrypted in the `key.aes` file and will not be easily extractable.
+The software will ask if you would like to display the key it has generated. As of version 1.2, this is very important because the key is now encrypted in the `key.aes` file and will not be easily extractable.
 
 **Write to file**
 
