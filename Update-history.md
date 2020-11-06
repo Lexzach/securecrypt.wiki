@@ -1,7 +1,7 @@
-# v1.2 [11/5/2020]
+# v1.2 [11/6/2020]
 - Key is now encrypted in key.aes file
 - Key will be decrypted using a public key found in the program
-- View key message changed to show that it will be hard to extract key if it isn't viewed
+- View key message changed to show that it will be hard to extract the key if it isn't viewed
 
-# v1.1 [11/6/2020]
+# v1.1 [11/5/2020]
 - Release version
