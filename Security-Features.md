@@ -1,1 +1,7 @@
-d
+**Secure erase of local variable**
+
+When the user is prompted to `press enter to exit to main and erase all local variables` this means that all the local variables (found below) are all erased to a value of `""` (blank). This adds an extra layer of security so outside programs can't easily look into the memory address of this program and grab the key from there.
+
+**`key.aes` file encryption**
+
+As of version 1.2, the key is encrypted in the `key.aes` file using a public key. This means that the key is not stored in plaintext in the `key.aes` file but instead requires the public key found in the program to unlock it.
