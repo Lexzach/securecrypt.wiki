@@ -5,3 +5,26 @@ When the user is prompted to `press enter to exit to main and erase all local va
 **`key.aes` file encryption**
 
 As of version 1.2, the key is encrypted in the `key.aes` file using a public key. This means that the key is not stored in plaintext in the `key.aes` file but instead requires the public key found in the program to unlock it.
+
+**List of local variables erased in the secure-erase process**
+
+```
+- key
+- keyFromFile
+- encryptedText
+- encodedText
+- textToEncrypt
+- answer
+- fileToEncrypt
+- filetoEncryptEndless (defunct)
+- fileEncryptor
+- encryptedFileText
+- fileToDecrypt
+- filetoDecryptEndless (defunct)
+- finalFile
+- fileDecryptor
+- displayKey
+- decryptedFileText
+- decryptedText
+- textToDecrypt
+```
