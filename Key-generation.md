@@ -8,4 +8,4 @@ The software will ask if you would like to display the key it has generated.
 
 **Write to file**
 
-The software will ask if you want the software to generate a key file to place the key in. The file will be called `key.aes`. The software will also prompt you if a key file is already present in the program's directory.
+The software will ask if you want the software to generate a key file to place the key in. The file will be called `key.aes`. The software will also prompt you if a key file is already present in the program's directory and will require the user to type `confirm` to confirm overwritting of old key.
