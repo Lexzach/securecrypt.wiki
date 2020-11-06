@@ -1,3 +1,4 @@
-Welcome to the SecureCrypt wiki!
+# Welcome to the SecureCrypt Wiki!
 
-This will show you how to operate this software! 
+**Wiki pages are on the right side**
+**--------------->**
