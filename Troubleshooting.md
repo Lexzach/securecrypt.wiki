@@ -2,7 +2,7 @@
 
 `Fatal Error: No key detected.`
 
-This error occurs when no file called `key.aes` was found in the same directory as the program. If you are encrypting something, the program will prompt you if you would like to generate a new key. If you are decrypting, the program will close.
+This error occurs when your encryption key file (`key.aes`) isn't found in the same directory as the program. If you are encrypting something, the program will prompt you if you would like to generate a new key. If you are decrypting, the program will close.
 
 `Fatal Error: File provided does not exist.`
 
