@@ -1,4 +1,8 @@
-**Secure erase of local variable**
+**Encryption method**
+
+This program uses 256-bit (32 byte) AES encryption. Each key is 32 characters long but will appear much bigger in the `key.aes` file because it is encrypted using the public key for this program.
+
+**Secure-erase of local variable**
 
 When the user is prompted to `press enter to exit to main and erase all local variables` this means that all the local variables (found below) are all erased to a value of `""` (blank). This adds an extra layer of security so outside programs can't easily look into the memory address of this program and grab the key from there.
 
